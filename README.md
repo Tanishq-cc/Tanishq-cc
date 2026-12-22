@@ -198,10 +198,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=Tanishq-cc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4"
-    alt="Tanishq's GitHub trophies"
-  />
+  <img src="https://github-profile-trophy.vercel.app/?username=Tanishq-cc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4" alt="Tanishq's GitHub trophies" />
 </div>
 
 ---
@@ -209,22 +206,19 @@ A complete e-commerce application with user authentication, product browsing, fi
 ## 📊 Contribution Activity
 
 <div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishq-cc&theme=tokyo-night&hide_border=true"
-    alt="Tanishq's GitHub contribution activity"
-  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishq-cc&theme=tokyo-night&hide_border=true" alt="Tanishq's GitHub contribution activity" />
 </div>
+
+---
 
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg"
-    alt="Tanishq's GitHub contribution snake"
-  />
+  <img src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg" alt="Tanishq's GitHub contribution snake" />
 </div>
 
 ---
+
 # 🧠 Currently Learning
 
 <div align="center">
