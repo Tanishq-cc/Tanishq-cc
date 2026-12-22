@@ -40,6 +40,7 @@
 
 ---
 
+
 ## 🧑‍💻 About Me
 
 Hi! I'm **Tanishq**, a **Web and Machine Learning Developer** passionate about building useful web applications and exploring machine learning.
@@ -93,6 +94,8 @@ const Tanishq = {
 
 ---
 
+
+
 # ⚡ What I Do
 
 | 💻 Development                | 🧠 Problem Solving               |
@@ -108,6 +111,7 @@ const Tanishq = {
 | Authentication    | GitHub    |
 
 ---
+
 
 # 🛠️ Tech Arsenal
 
@@ -142,6 +146,7 @@ const Tanishq = {
 </p>
 
 ---
+
 
 # 🚀 Featured Projects
 
@@ -197,6 +202,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 ---
 
+
 ## 📊 Tanishq's GitHub Dashboard
 
 <p align="center">
@@ -211,6 +217,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 </div>
 
 
+
 ## 🔥 GitHub Streak
 
 <div align="center">
@@ -221,6 +228,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 </div>
 
 ---
+
 
 ## 🚀 Featured Projects
 
@@ -235,11 +243,13 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 ---
 
+
 ## 🐍 Contribution Activity
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg" alt="Tanishq's contribution snake" />
 </div>
+
 
 
 # 🧠 Currently Learning
@@ -256,6 +266,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 </div>
 
 ---
+
 
 # 🎯 Tanishq's 2026 Roadmap
 
@@ -278,6 +289,7 @@ A complete e-commerce application with user authentication, product browsing, fi
              Open Source 🌍
              
 
+
 ### Progress
 
 * [x] 💻 Build Full Stack Projects
@@ -290,6 +302,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 * [ ] 🌍 Contribute regularly to Open Source
 
 ---
+
 
 # 💼 Open to Opportunities
 
@@ -308,6 +321,8 @@ I'm interested in opportunities related to:
 If you're building something interesting, let's connect and create something awesome. 🚀
 
 ---
+
+
 
 # 🌐 Connect With Me
 
@@ -332,6 +347,7 @@ If you're building something interesting, let's connect and create something awe
 </div>
 
 ---
+
 
 <div align="center">
 
