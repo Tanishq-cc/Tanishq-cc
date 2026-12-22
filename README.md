@@ -190,10 +190,21 @@ A complete e-commerce application with user authentication, product browsing, fi
   <strong>Web Developer • Machine Learning Developer</strong>
 </p>
 
+## 🔥 GitHub Streak
+
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Tanishq-cc&show_icons=true&theme=tokyonight&hide_border=true" alt="Tanishq's GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishq-cc&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img
+    src="https://streak-stats.demolab.com?user=Tanishq-cc&theme=tokyonight&hide_border=true"
+    alt="Tanishq's GitHub streak"
+  />
 </div>
+
+---
+
+## 🚀 Featured Projects
+
+- **[Web project name](https://github.com/Tanishq-cc/Netflix_Tanishq)** —A Netflix-inspired streaming website featuring a modern user interface, responsive design, and interactive elements built using HTML, CSS, and JavaScript.
+- **[Machine learning project name](https://github.com/Tanishq-cc/TruthLens)** — TruthLens is an AI-powered fake news detection and fact-checking platform that analyzes online content to identify misinformation and assess the credibility of news using machine learning and artificial intelligence.
 
 ## 🏆 GitHub Trophies
 
@@ -203,21 +214,16 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 ---
 
-## 📊 Contribution Activity
+## 🐍 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishq-cc&theme=tokyo-night&hide_border=true" alt="Tanishq's GitHub contribution activity" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake.svg">
+    <img alt="Tanishq's contribution snake" src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake.svg">
+  </picture>
 </div>
 
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg" alt="Tanishq's GitHub contribution snake" />
-</div>
-
----
 
 # 🧠 Currently Learning
 
