@@ -30,7 +30,7 @@
         </a>
       </p>
     </td>
-    <td width="35%" align="right">
+    <td width="35%" align="centre">
       <img width="280" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer working at a computer" />
     </td>
   </tr>
