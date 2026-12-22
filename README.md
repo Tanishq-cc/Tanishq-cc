@@ -11,7 +11,7 @@
 ### 🚀 Full Stack Developer • JAVASCRIPT • DJANGO • PYTHON • C++
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Developer;Learning+New+Technologies;Building+Useful+Projects;Exploring+Open+Source" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Web+Developer;Machine+Learning+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning;Always+Learning+%F0%9F%9A%80" />
 </p>
 
 <p>
@@ -29,11 +29,21 @@
 
 ## 🧑‍💻 About Me
 
-Hi! I'm **Tanishq**, interested in learning new technologies and building useful projects.
+Hi! I'm **Tanishq**, a **Web and Machine Learning Developer** passionate about building useful web applications and exploring machine learning.
 
-I enjoy exploring software development and creating practical solutions.
+I enjoy creating user-friendly web experiences and developing intelligent solutions with data and machine learning.
 
 ```javascript
+const tanishq = {
+    github: "Tanishq-cc",
+    roles: ["Web Developer", "Machine Learning Developer"],
+    interests: [
+        "Web Development",
+        "Machine Learning",
+        "Artificial Intelligence"
+    ],
+    mindset: "Learn → Build → Improve 🚀"
+};
 const Tanishq = {
     role: "Full Stack Developer",
 
