@@ -1,25 +1,11 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
+# 👋 Hey, I'm Tanishq
 
-<!--                       TANISHQ - GITHUB                          -->
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-
-# 👋 Hey, I'm **Tanishq**
-
-### 🚀 Full Stack Developer • JAVASCRIPT • DJANGO • PYTHON • C++
-
-<div align="center">
-
-# 👋 Hey, I'm **Tanishq**
-
-### 🚀 Web Developer • Machine Learning Developer
-
-</div>
+### 🚀 Full-Stack Web Developer • Machine Learning Developer
+**JavaScript · Django · Python · C++**
 
 <table>
   <tr>
-    <td width="65%" align="left">
+    <td width="65%" valign="top">
       <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&vCenter=true&width=500&lines=Web+Developer;Machine+Learning+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning" alt="Web and machine learning developer" />
       <p>
         <a href="https://github.com/Tanishq-cc">
@@ -30,199 +16,90 @@
         </a>
       </p>
     </td>
-    <td width="35%" align="right">
+    <td width="35%" valign="top">
       <img width="280" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer working at a computer" />
     </td>
   </tr>
 </table>
 
 ---
+
 ## 🧑‍💻 About Me
 
-Hi! I'm **Tanishq**, a **Web and Machine Learning Developer** passionate about building useful web applications and exploring machine learning.
-
-I enjoy creating user-friendly web experiences and developing intelligent solutions with data and machine learning.
+Hi, I'm **Tanishq**, a web and machine learning developer. I enjoy building useful web applications and exploring how machine learning can solve real-world problems.
 
 ```javascript
 const tanishq = {
-    github: "Tanishq-cc",
-    roles: ["Web Developer", "Machine Learning Developer"],
-    interests: [
-        "Web Development",
-        "Machine Learning",
-        "Artificial Intelligence"
-    ],
-    mindset: "Learn → Build → Improve 🚀"
-};
-const Tanishq = {
-    role: "Full Stack Developer",
-
-    stack: [
-        "React.js",
-        "Node.js",
-        "Django",
-        "Python"
-    ],
-
-    databases: [
-        "MongoDB",
-        "MySQL",
-    ],
-
-    interests: [
-        "Web Development",
-        "Backend Engineering",
-        "AI",
-        "Open Source"
-    ],
-
-    currentlyLearning: [
-        "DSA",
-        "System Design",
-        "Cloud",
-    ],
-
-    mindset: "Build → Learn → Improve 🚀"
+  github: "Tanishq-cc",
+  roles: ["Web Developer", "Machine Learning Developer"],
+  stack: ["JavaScript", "React.js", "Node.js", "Django", "Python", "C++"],
+  databases: ["MongoDB", "MySQL"],
+  interests: ["Web Development", "Machine Learning", "AI", "Open Source"],
+  currentlyLearning: ["DSA", "System Design", "Cloud"],
+  mindset: "Learn → Build → Improve 🚀"
 };
 ```
 
-<br clear="right"/>
+## ⚡ What I Do
+
+| Development | Problem Solving |
+| --- | --- |
+| Build full-stack applications | Learn DSA and algorithms |
+| Design REST APIs | Debug and improve applications |
+| Work with databases | Explore scalable solutions |
+| Deploy web applications | Keep learning new technologies |
+
+| Backend | Deployment |
+| --- | --- |
+| Django, Node.js, REST APIs | Vercel, Netlify |
+| Authentication | GitHub |
 
 ---
 
-# ⚡ What I Do
+## 🛠️ Tech Arsenal
 
-| 💻 Development                | 🧠 Problem Solving               |
-| ----------------------------- | -------------------------------- |
-| Build full-stack applications | Learn DSA & algorithms           |
-| Design REST APIs              | Optimize application performance |
-| Work with databases           | Debug complex problems           |
-| Deploy applications           | Learn scalable architectures     |
+### Languages
 
-| 🚀 Backend        | ☁️ DevOps |
-| Django / Python   | Vercel    |
-| REST APIs         | Netlify   |
-| Authentication    | GitHub    |
+<img src="https://skillicons.dev/icons?i=python,js,java,html,css,cpp" alt="Programming languages" />
 
----
+### Web Development
 
-# 🛠️ Tech Arsenal
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,django" alt="Web development technologies" />
 
-### 👨‍💻 Languages
+### Databases
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,javascript,java,html,css,c++" />
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="Databases" />
 
-### 🎨 Frontend
+### Tools & Deployment
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,render" />
-</p>
-
-### ⚙️ Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,django,render" />
-</p>
-
-### 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postman" />
-</p>
-
-### ☁️ Tools & Deployment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify" alt="Development tools" />
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-<div align="center">
+### [Netflix Tanishq](https://github.com/Tanishq-cc/Netflix_Tanishq)
 
-## 🏢 Employee Management System
+A Netflix-inspired streaming website featuring a modern, responsive interface and interactive elements built with HTML, CSS, and JavaScript.
 
-**React.js • Node.js • Django • MongoDB • CSS**
+### [TruthLens](https://github.com/Tanishq-cc/TruthLens)
 
-A full-stack employee management platform designed to manage employees and organizational data through a modern web interface.
-
-**Highlights**
-
-`Authentication` • `REST API` • `CRUD Operations` • `MongoDB` • `Responsive UI`
-
-<br>
-
-## 💬 Social Media Application
-
-**Cloudinary**
-
-A full-stack social platform with real-time communication and social networking functionality.
-
-**Features**
-
-`Authentication` • `Cloudinary`
-
-<br>
-
-## 🏥 We Care Medical System
-
-**Django • Python • MySQL**
-
-A web-based medical assistance platform focused on providing users with an accessible interface for medical-related information.
-
-**Stack**
-
-`Django` • `Python` • `MySQL` • `HTML` • `CSS`
-
-<br>
-
-## 🛒 E-Commerce Platform
-
-**MERN Stack**
-
-A complete e-commerce application with user authentication, product browsing, filtering and shopping cart functionality.
-
-**Features**
-
-`Login/Signup` • `Products` • `Filtering` • `Cart` • `User Management`
-
-</div>
+An AI-powered fake-news detection and fact-checking platform that analyzes online content to help assess the credibility of news.
 
 ---
 
-## 📊 Tanishq's GitHub Dashboard
-
-<p align="center">
-  <strong>Web Developer • Machine Learning Developer</strong>
-</p>
-
-## 📈 GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=Tanishq-cc&show_icons=true&hide_border=true&theme=tokyonight" alt="Tanishq's GitHub stats" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishq-cc&layout=compact&hide_border=true&theme=tokyonight" alt="Tanishq's most-used languages" />
 </div>
 
-
 ## 🔥 GitHub Streak
 
 <div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Tanishq-cc&theme=tokyonight&hide_border=true"
-    alt="Tanishq's GitHub streak"
-  />
+  <img src="https://streak-stats.demolab.com?user=Tanishq-cc&theme=tokyonight&hide_border=true" alt="Tanishq's GitHub streak" />
 </div>
-
----
-
-## 🚀 Featured Projects
-
-- **[Web project name](https://github.com/Tanishq-cc/Netflix_Tanishq)** —A Netflix-inspired streaming website featuring a modern user interface, responsive design, and interactive elements built using HTML, CSS, and JavaScript.
-- **[Machine learning project name](https://github.com/Tanishq-cc/TruthLens)** — TruthLens is an AI-powered fake news detection and fact-checking platform that analyzes online content to identify misinformation and assess the credibility of news using machine learning and artificial intelligence.
 
 ## 🏆 GitHub Trophies
 
@@ -230,32 +107,24 @@ A complete e-commerce application with user authentication, product browsing, fi
   <img src="https://github-profile-trophy.vercel.app/?username=Tanishq-cc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4" alt="Tanishq's GitHub trophies" />
 </div>
 
----
-
 ## 🐍 Contribution Activity
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg" alt="Tanishq's contribution snake" />
 </div>
 
-
-# 🧠 Currently Learning
-
-<div align="center">
-
-|     Technology    |             Focus            |
-| :---------------: | :--------------------------: |
-|       🧩 DSA      | Algorithms & Problem Solving |
-|     🍃 MongoDB    |   Advanced Database Design   |
-|      ☁️ Cloud     |  Deployment & Infrastructure |
-| 🏗️ System Design  |     Scalable Applications    |
-
-</div>
-
 ---
 
-# 🎯 Tanishq's 2026 Roadmap
+## 🧠 Currently Learning
 
+- 🧩 **DSA:** Algorithms and problem solving
+- 🍃 **MongoDB:** Advanced database design
+- ☁️ **Cloud:** Deployment and infrastructure
+- 🏗️ **System Design:** Scalable applications
+
+## 🎯 Tanishq's 2026 Roadmap
+
+```text
                  2026
                    │
         ┌──────────┼──────────┐
@@ -265,7 +134,6 @@ A complete e-commerce application with user authentication, product browsing, fi
         ▼          ▼          ▼
     Algorithms   APIs       Docker
         │       Security     CI/CD
-        │          │          │
         └──────────┼──────────┘
                    │
                    ▼
@@ -273,77 +141,46 @@ A complete e-commerce application with user authentication, product browsing, fi
                    │
                    ▼
              Open Source 🌍
-             
+```
 
 ### Progress
 
-* [x] 💻 Build Full Stack Projects
-* [x] ⚛️ Learn React
-* [x] 🟢 Learn Node.js
-* [x] 🐍 Learn Django
-* [ ] 🧠 Master DSA
-* [ ] 🏗️ Improve System Design
-* [ ] ☁️ Deploy more production applications
-* [ ] 🌍 Contribute regularly to Open Source
+- [x] Build full-stack projects
+- [x] Learn React
+- [x] Learn Node.js
+- [x] Learn Django
+- [ ] Master DSA
+- [ ] Improve system design
+- [ ] Deploy more production applications
+- [ ] Contribute regularly to open source
 
 ---
 
-# 💼 Open to Opportunities
+## 💼 Open to Opportunities
 
 I'm interested in opportunities related to:
 
-### `Full Stack Development`
+- Full-stack development
+- Web development
+- Django and Python
+- Machine learning
+- Backend development
 
-### `MERN Stack`
+## 🌐 Connect With Me
 
-### `Django / Python`
-
-### `Backend Development`
-
-### `Software Engineering`
-
-If you're building something interesting, let's connect and create something awesome. 🚀
-
----
-
-# 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/tanishq-raw">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https:/port-folio-tau-gold.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="mailto:gtanishq61@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Tanishq-cc">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanishq-raw)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://port-folio-tau-gold.vercel.app)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gtanishq61@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tanishq-cc)
 
 ---
 
-<div align="center">
+### 💡 Developer Philosophy
 
-### 💡 Tanishq's Developer Philosophy
+> **“Keep learning, keep building, and make every project count.”**
 
-> **"Keep learning, keep building, and make every project count."**
-
-<br>
-
-### ⭐ If you find my projects useful, consider giving them a star!
-
-<br>
+⭐ If you find my projects useful, consider giving them a star!
 
 **Thanks for visiting my profile! 🚀**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Decorative footer" />
