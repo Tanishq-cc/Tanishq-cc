@@ -246,16 +246,15 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 ---
 
-## 📊 Contribution Activity
+## 🐍 Contribution Activity
 
-<div align="center">
+<p align="center">
   <img
-    src="https://ghchart.rshah.org/00D9FF/Tanishq-cc"
-    alt="Tanishq's GitHub contribution chart"
+    src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="Tanishq's GitHub contribution snake"
   />
-</div>
-
-
+</p>
 # 🧠 Currently Learning
 
 <div align="center">
