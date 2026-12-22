@@ -4,7 +4,8 @@
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-
+<div align="center">
+  
 # 👋 Hey, I'm **Tanishq**
 
 ### 🚀 Full Stack Developer • JAVASCRIPT • DJANGO • PYTHON • C++
