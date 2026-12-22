@@ -12,7 +12,6 @@
 
 <table>
   <tr>
-    <td align="center">
       <p>
         <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Web+Developer;Machine+Learning+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning;Always+Learning+%F0%9F%9A%80" alt="Web and machine learning developer" />
       </p>
@@ -24,7 +23,6 @@
           <img src="https://img.shields.io/github/followers/Tanishq-cc?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
         </a>
       </p>
-    </td>
     <td align="center" width="35%">
       <img width="300" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer working at a computer" />
     </td>
