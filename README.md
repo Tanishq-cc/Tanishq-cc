@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-<!--                    HARSH KUMAR - GITHUB                         -->
+<!--                       TANISHQ - GITHUB                          -->
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
@@ -11,15 +11,15 @@
 ### 🚀 Full Stack Developer • JAVASCRIPT • DJANGO • PYTHON • C++
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;Django+%26+Python+Enthusiast;Backend+%26+API+Developer;Open+Source+Contributor;Building+Real-World+Solutions+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Developer;Learning+New+Technologies;Building+Useful+Projects;Exploring+Open+Source" />
 </p>
 
 <p>
-  <a href="https://github.com/haxzh">
-    <img src="https://komarev.com/ghpvc/?username=haxzh&label=Profile%20Views&color=00D9FF&style=for-the-badge" />
+  <a href="https://github.com/Tanishq-cc">
+    <img src="https://komarev.com/ghpvc/?username=Tanishq-cc&label=Profile%20Views&color=00D9FF&style=for-the-badge" />
   </a>
-  <a href="https://github.com/haxzh?tab=followers">
-    <img src="https://img.shields.io/github/followers/haxzh?style=for-the-badge&logo=github&label=Followers" />
+  <a href="https://github.com/Tanishq-cc?tab=followers">
+    <img src="https://img.shields.io/github/followers/Tanishq-cc?style=for-the-badge&logo=github&label=Followers" />
   </a>
 </p>
 
@@ -27,13 +27,11 @@
 
 ---
 
-<img align="right" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
-
 ## 🧑‍💻 About Me
 
-Hi! I'm **Harsh Kumar**, a **BCA graduate and Full Stack Developer** passionate about building scalable, useful and user-friendly applications.
+Hi! I'm **Tanishq**, interested in learning new technologies and building useful projects.
 
-I enjoy working across the stack — from designing responsive interfaces to building APIs, databases and deployment pipelines.
+I enjoy exploring software development and creating practical solutions.
 
 ```javascript
 const Tanishq = {
