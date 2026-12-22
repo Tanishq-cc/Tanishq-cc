@@ -252,13 +252,8 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishq-cc&theme=tokyo-night&hide_border=true&area=true"
-    alt="Tanishq's GitHub contribution activity"
-  />
-  <br />
-  <img
-    src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg"
-    alt="Tanishq's contribution snake"
+    src="https://ghchart.rshah.org/00D9FF/Tanishq-cc"
+    alt="Tanishq's GitHub contribution chart"
   />
 </div>
 
