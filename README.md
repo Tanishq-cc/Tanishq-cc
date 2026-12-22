@@ -15,8 +15,6 @@
 
 <div align="center">
 
-# 👋 Hey, I'm **Tanishq**
-
 ### 🚀 Web Developer • Machine Learning Developer
 
 </div>
