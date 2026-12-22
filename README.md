@@ -4,11 +4,14 @@
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-<div align="center">
   
+<div align="center">
+
 # 👋 Hey, I'm **Tanishq**
 
-### 🚀 Full Stack Developer • JAVASCRIPT • DJANGO • PYTHON • C++
+### 🚀 Full Stack Developer • JavaScript • Django • Python • C++
+
+</div>
 
 <div align="center">
 
