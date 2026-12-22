@@ -184,47 +184,37 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 ---
 
-# 📈 GitHub Analytics
+## 📊 Tanishq's GitHub Dashboard
+
+<p align="center">
+  <strong>Web Developer • Machine Learning Developer</strong>
+</p>
 
 <div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Tanishq-cc&show_icons=true&theme=tokyonight&hide_border=true" alt="Tanishq's GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishq-cc&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Tanishq-cc&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
+## 🔥 GitHub Streak
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishq-cc&layout=compact&hide_border=true&theme=tokyonight" />
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Tanishq-cc&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Tanishq-cc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
+</div>
+
+## 🐍 Contribution Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" />
 </div>
 
 ---
 
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Tanishq-cc&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Tanishq-cc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
-
-</div>
-
----
-
-# 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg" />
-
-</div>
-
----
 
 # 🧠 Currently Learning
 
