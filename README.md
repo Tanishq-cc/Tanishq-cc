@@ -10,11 +10,18 @@
 
 ### 🚀 Full Stack Developer • JAVASCRIPT • DJANGO • PYTHON • C++
 
+<div align="center">
+
+# 👋 Hey, I'm **Tanishq**
+
+### 🚀 Web Developer • Machine Learning Developer
+
+</div>
+
 <table>
   <tr>
-      <p>
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Web+Developer;Machine+Learning+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning;Always+Learning+%F0%9F%9A%80" alt="Web and machine learning developer" />
-      </p>
+    <td width="65%" align="left">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&vCenter=true&width=500&lines=Web+Developer;Machine+Learning+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning" alt="Web and machine learning developer" />
       <p>
         <a href="https://github.com/Tanishq-cc">
           <img src="https://komarev.com/ghpvc/?username=Tanishq-cc&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile views" />
@@ -23,14 +30,14 @@
           <img src="https://img.shields.io/github/followers/Tanishq-cc?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
         </a>
       </p>
-    <td align="center" width="35%">
-      <img width="300" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer working at a computer" />
+    </td>
+    <td width="35%" align="right">
+      <img width="280" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer working at a computer" />
     </td>
   </tr>
 </table>
 
 ---
-
 ## 🧑‍💻 About Me
 
 Hi! I'm **Tanishq**, a **Web and Machine Learning Developer** passionate about building useful web applications and exploring machine learning.
