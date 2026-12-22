@@ -36,13 +36,12 @@ Hi! I'm **Harsh Kumar**, a **BCA graduate and Full Stack Developer** passionate 
 I enjoy working across the stack — from designing responsive interfaces to building APIs, databases and deployment pipelines.
 
 ```javascript
-const harsh = {
+const Tanishq = {
     role: "Full Stack Developer",
 
     stack: [
         "React.js",
         "Node.js",
-        "Express.js",
         "Django",
         "Python"
     ],
@@ -50,7 +49,6 @@ const harsh = {
     databases: [
         "MongoDB",
         "MySQL",
-        "PostgreSQL"
     ],
 
     interests: [
@@ -64,7 +62,6 @@ const harsh = {
         "DSA",
         "System Design",
         "Cloud",
-        "Docker"
     ],
 
     mindset: "Build → Learn → Improve 🚀"
@@ -85,8 +82,6 @@ const harsh = {
 | Deploy applications           | Learn scalable architectures     |
 
 | 🚀 Backend        | ☁️ DevOps |
-| ----------------- | --------- |
-| Node.js / Express | Docker    |
 | Django / Python   | Vercel    |
 | REST APIs         | Netlify   |
 | Authentication    | GitHub    |
@@ -104,25 +99,25 @@ const harsh = {
 ### 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=react" />
 </p>
 
 ### ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,django" />
+<img src="https://skillicons.dev/icons?i=nodejs,django" />
 </p>
 
 ### 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,firebase" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
 ### ☁️ Tools & Deployment
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel,netlify" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" />
 </p>
 
 ---
@@ -133,7 +128,7 @@ const harsh = {
 
 ## 🏢 Employee Management System
 
-**React.js • Node.js • Express.js • MongoDB • Tailwind CSS**
+**React.js • Node.js • Django • MongoDB • CSS**
 
 A full-stack employee management platform designed to manage employees and organizational data through a modern web interface.
 
@@ -145,13 +140,13 @@ A full-stack employee management platform designed to manage employees and organ
 
 ## 💬 Social Media Application
 
-**MERN • Socket.IO • JWT • bcrypt • Cloudinary**
+**Cloudinary**
 
 A full-stack social platform with real-time communication and social networking functionality.
 
 **Features**
 
-`Authentication` • `Posts` • `Likes` • `Comments` • `Follow/Unfollow` • `Real-Time Chat` • `Cloudinary`
+`Authentication` • `Cloudinary`
 
 <br>
 
@@ -185,9 +180,9 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=haxzh&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Tanishq-cc&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haxzh&layout=compact&hide_border=true&theme=tokyonight" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishq-cc&layout=compact&hide_border=true&theme=tokyonight" />
 
 </div>
 
@@ -197,7 +192,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=haxzh&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Tanishq-cc&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -207,7 +202,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=haxzh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=Tanishq-cc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
 
 </div>
 
@@ -217,7 +212,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+<img src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
 
@@ -231,17 +226,15 @@ A complete e-commerce application with user authentication, product browsing, fi
 | :---------------: | :--------------------------: |
 |       🧩 DSA      | Algorithms & Problem Solving |
 |     🍃 MongoDB    |   Advanced Database Design   |
-|     🐳 Docker     |       Containerization       |
 |      ☁️ Cloud     |  Deployment & Infrastructure |
-| 🏗️ System Design |     Scalable Applications    |
+| 🏗️ System Design  |     Scalable Applications    |
 
 </div>
 
 ---
 
-# 🎯 My 2026 Roadmap
+# 🎯 Tanishq's 2026 Roadmap
 
-```text
                  2026
                    │
         ┌──────────┼──────────┐
@@ -259,11 +252,10 @@ A complete e-commerce application with user authentication, product browsing, fi
                    │
                    ▼
              Open Source 🌍
-```
+             
 
 ### Progress
 
-* [x] 🎓 Complete BCA
 * [x] 💻 Build Full Stack Projects
 * [x] ⚛️ Learn React
 * [x] 🟢 Learn Node.js
@@ -297,19 +289,19 @@ If you're building something interesting, let's connect and create something awe
 
 <div align="center">
 
-<a href="https://linkedin.com/in/haxzh">
+<a href="https://www.linkedin.com/in/tanishq-raw">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://portfoliohaxzh.netlify.app/">
+<a href="https:/port-folio-tau-gold.vercel.app">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
-<a href="mailto:harshshakya908435@gmail.com">
+<a href="mailto:gtanishq61@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/haxzh">
+<a href="https://github.com/Tanishq-cc">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -319,9 +311,9 @@ If you're building something interesting, let's connect and create something awe
 
 <div align="center">
 
-### 💡 Developer Philosophy
+### 💡 Tanishq's Developer Philosophy
 
-> **"Build things that solve real problems."**
+> **"Keep learning, keep building, and make every project count."**
 
 <br>
 
