@@ -6,9 +6,9 @@
 
 <div align="center">
 
-# 👋 Hey, I'm **Harsh Kumar**
+# 👋 Hey, I'm **Tanishq**
 
-### 🚀 Full Stack Developer • MERN • Django • Python
+### 🚀 Full Stack Developer • JAVASCRIPT • DJANGO • PYTHON • C++
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;Django+%26+Python+Enthusiast;Backend+%26+API+Developer;Open+Source+Contributor;Building+Real-World+Solutions+%F0%9F%9A%80" />
