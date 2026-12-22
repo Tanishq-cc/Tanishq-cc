@@ -101,25 +101,25 @@ const Tanishq = {
 ### 👨‍💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,javascript,java,php,html,css" />
+<img src="https://skillicons.dev/icons?i=python,javascript,java,html,css,c++,machine learning" />
 </p>
 
 ### 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react" />
+<img src="https://skillicons.dev/icons?i=react,render" />
 </p>
 
 ### ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,django" />
+<img src="https://skillicons.dev/icons?i=nodejs,django,render" />
 </p>
 
 ### 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postman" />
 </p>
 
 ### ☁️ Tools & Deployment
@@ -195,27 +195,36 @@ A complete e-commerce application with user authentication, product browsing, fi
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanishq-cc&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
-## 🔥 GitHub Streak
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Tanishq-cc&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
-
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Tanishq-cc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
-</div>
-
-## 🐍 Contribution Activity
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" />
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=Tanishq-cc&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=4"
+    alt="Tanishq's GitHub trophies"
+  />
 </div>
 
 ---
 
+## 📊 Contribution Activity
 
+<div align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishq-cc&theme=tokyo-night&hide_border=true"
+    alt="Tanishq's GitHub contribution activity"
+  />
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg"
+    alt="Tanishq's GitHub contribution snake"
+  />
+</div>
+
+---
 # 🧠 Currently Learning
 
 <div align="center">
