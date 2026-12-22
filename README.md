@@ -19,7 +19,7 @@
 
 <table>
   <tr>
-    <td width="50%" align="centre">
+    <td width="75%" align="centre">
       <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&vCenter=true&width=500&lines=Web+Developer;Machine+Learning+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning" alt="Web and machine learning developer" />
       <p>
         <a href="https://github.com/Tanishq-cc">
@@ -30,7 +30,7 @@
         </a>
       </p>
     </td>
-    <td width="50%" align="centre">
+    <td width="25%" align="centre">
       <img width="280" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer working at a computer" />
     </td>
   </tr>
