@@ -370,4 +370,4 @@ If you're building something interesting, let's connect and create something awe
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 
 </div>
-write evrything in good alignment 
+
