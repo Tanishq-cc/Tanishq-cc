@@ -19,9 +19,11 @@
 
 <table>
   <tr>
-    <td width="75%" align="centre">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&vCenter=true&width=500&lines=Web+Developer;Machine+Learning+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning" alt="Web and machine learning developer" />
-      <p>
+    <td width="65%" align="center" valign="middle">
+      <p align="center">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Web+Developer;Machine+Learning+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning" alt="Web and machine learning developer" />
+      </p>
+      <p align="center">
         <a href="https://github.com/Tanishq-cc">
           <img src="https://komarev.com/ghpvc/?username=Tanishq-cc&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile views" />
         </a>
@@ -30,13 +32,14 @@
         </a>
       </p>
     </td>
-    <td width="25%" align="centre">
+    <td width="35%" align="center" valign="middle">
       <img width="280" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="Developer working at a computer" />
     </td>
   </tr>
 </table>
 
 ---
+
 ## 🧑‍💻 About Me
 
 Hi! I'm **Tanishq**, a **Web and Machine Learning Developer** passionate about building useful web applications and exploring machine learning.
