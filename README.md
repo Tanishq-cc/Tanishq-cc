@@ -10,22 +10,6 @@
 
 ### 🚀 Full Stack Developer • JAVASCRIPT • DJANGO • PYTHON • C++
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Web+Developer;Machine+Learning+Developer;Building+Web+Applications;Exploring+AI+%26+Machine+Learning;Always+Learning+%F0%9F%9A%80" />
-</p>
-
-<p>
-  <a href="https://github.com/Tanishq-cc">
-    <img src="https://komarev.com/ghpvc/?username=Tanishq-cc&label=Profile%20Views&color=00D9FF&style=for-the-badge" />
-  </a>
-  <a href="https://github.com/Tanishq-cc?tab=followers">
-    <img src="https://img.shields.io/github/followers/Tanishq-cc?style=for-the-badge&logo=github&label=Followers" />
-  </a>
-</p>
-
-</div>
-
----
 <table>
   <tr>
     <td align="center" width="65%">
