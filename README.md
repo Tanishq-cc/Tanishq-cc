@@ -101,7 +101,7 @@ const Tanishq = {
 ### 👨‍💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,javascript,java,html,css,c++,machine learning" />
+<img src="https://skillicons.dev/icons?i=python,javascript,java,html,css,c++" />
 </p>
 
 ### 🎨 Frontend
