@@ -239,6 +239,7 @@ A complete e-commerce application with user authentication, product browsing, fi
 - **[Web project name](https://github.com/Tanishq-cc/Netflix_Tanishq)** —A Netflix-inspired streaming website featuring a modern user interface, responsive design, and interactive elements built using HTML, CSS, and JavaScript.
 - **[Machine learning project name](https://github.com/Tanishq-cc/TruthLens)** — TruthLens is an AI-powered fake news detection and fact-checking platform that analyzes online content to identify misinformation and assess the credibility of news using machine learning and artificial intelligence.
 
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
@@ -247,13 +248,19 @@ A complete e-commerce application with user authentication, product browsing, fi
 
 ---
 
-
-## 🐍 Contribution Activity
+## 📊 Contribution Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg" alt="Tanishq's contribution snake" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishq-cc&theme=tokyo-night&hide_border=true&area=true"
+    alt="Tanishq's GitHub contribution activity"
+  />
+  <br />
+  <img
+    src="https://raw.githubusercontent.com/Tanishq-cc/Tanishq-cc/output/github-contribution-grid-snake-dark.svg"
+    alt="Tanishq's contribution snake"
+  />
 </div>
-
 
 
 # 🧠 Currently Learning
